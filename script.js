@@ -1,3 +1,4 @@
+
 const posts = [
   {
     id:1,
@@ -266,7 +267,6 @@ const posts = [
       <p><strong>The question is: Are you ready to sacrifice the moment for the memories of the moment?</strong></p>
     `
   }
-
 ];
 
 const postsEl = document.getElementById("posts");
@@ -426,6 +426,78 @@ const littleThoughts = [
 
       <p>And that is a rather uncomfortable thought to sit with.</p>
     `
+  },
+  {
+    id: "nature-of-obsession",
+    category: "little thoughts",
+    read: "5 min read",
+    title: "The Nature of Obsession: How Do We Become So Attached to Something?",
+    excerpt: "How does something ordinary gradually become such a significant part of our lives?",
+    body: `
+      <p>I've often wondered how something so ordinary can become such a significant part of our lives. A song, a television series, a person, a particular interest or even the anticipation of something that hasn't happened yet. How does something gradually occupy so much of our attention? And more importantly, how does it happen without us quite noticing?</p>
+
+      <p>I think obsession begins with expectation.</p>
+
+      <p>Before we become attached to something, we often develop a belief about how it will make us feel. We expect it to be exciting, comforting, entertaining or simply different from everything else. We haven't necessarily experienced it yet, but we've already imagined the happiness associated with it. The anticipation itself becomes rewarding.</p>
+
+      <p>And this is where I think the process begins. We aren't always attracted to something solely because of what it is. Sometimes, we're attracted to what we expect to experience through it.</p>
+
+      <h3>The beginning: Expectation</h3>
+
+      <p>Imagine discovering a new series. Before watching it, you hear about the characters, the storyline and the moments people seem to love. You begin imagining what watching it will feel like. You develop an expectation, and suddenly, even the thought of starting it becomes exciting.</p>
+
+      <p>The experience hasn't happened, but you've already assigned it a certain emotional value.</p>
+
+      <p>I think this is one of the interesting things about anticipation. It allows us to experience a little of the happiness we associate with something before actually experiencing it.</p>
+
+      <h3>The attraction: Making ordinary things extraordinary</h3>
+
+      <p>Once we experience something and enjoy it, we naturally want to return to it. We begin associating it with the feeling it gave us.</p>
+
+      <p>Something that was previously just a song becomes the song we keep playing. An ordinary evening becomes something we look forward to because we know we'll spend it watching our favourite series.</p>
+
+      <p>The activity itself might not have changed, but the meaning we've attached to it has.</p>
+
+      <p>Perhaps this is why certain interests become so exciting. They introduce something to look forward to in an otherwise ordinary routine. We start finding excitement in things that might not have seemed particularly interesting before.</p>
+
+      <h3>The repetition: When it becomes a routine</h3>
+
+      <p>As we repeatedly return to something, it gradually finds a place in our everyday lives. We begin expecting it to be there.</p>
+
+      <p>We look forward to the next episode, the next song, the next update or the next opportunity to experience that same feeling.</p>
+
+      <p>And somewhere in this repetition, the interest becomes more familiar. It is no longer just something we enjoy occasionally; it becomes something we associate with our everyday happiness.</p>
+
+      <p>I also wonder whether this is why breaking away from an obsession can sometimes feel difficult. When something has become part of our routine, leaving it means changing more than just an activity. We are also leaving behind something we've grown accustomed to anticipating.</p>
+
+      <h3>The exploration: The greener grass</h3>
+
+      <p>I think obsession also has something to do with exploration. There is always something more to discover. Another song, another episode, another detail, another thing to learn about the subject we're fascinated by.</p>
+
+      <p>We keep exploring because there is always the possibility of finding something even more exciting.</p>
+
+      <p>But this can become distracting. We become so occupied with finding the next interesting thing that we sometimes forget to appreciate what is already happening around us.</p>
+
+      <p>We spend so much time looking forward to the next experience that we might not fully live through the present one.</p>
+
+      <h3>When does it become unhealthy?</h3>
+
+      <p>I don't necessarily think obsession is a bad thing. Being deeply interested in something can be an enjoyable experience. It can introduce us to new interests, give us something to anticipate and make ordinary days feel a little more exciting.</p>
+
+      <p>But I think there is a distinction between enjoying something intensely and losing the ability to step away from it.</p>
+
+      <p>For me, the important question is control. Can we recognise when we want to stop? Can we put something aside and direct our attention elsewhere? Or has the interest started deciding where our attention goes?</p>
+
+      <p>I think obsession becomes unhealthy when we lose that sense of choice.</p>
+
+      <p>Perhaps we don't need to stop ourselves from becoming fascinated by things. Perhaps we just need to recognise when fascination begins taking more from our lives than it gives.</p>
+
+      <p>And maybe the most interesting part of obsession is that we don't always become attached to the thing itself. Sometimes, we become attached to the anticipation, the routine and the feeling of happiness we have learnt to associate with it.</p>
+
+      <p>Which leaves me with one question:</p>
+
+      <p><strong>Are we obsessed with the thing itself, or with the person we get to be when we're experiencing it?</strong></p>
+    `
   }
 ];
 
@@ -474,5 +546,4 @@ function openLittleThought(id){
 }
 
 renderLittleThoughts();
-
 render();
