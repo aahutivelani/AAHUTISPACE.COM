@@ -1,3 +1,4 @@
+
 :root {
   --cream: #fffaf0;
   --ink: #292530;
@@ -851,4 +852,23 @@ dialog::backdrop {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+/* LITTLE THOUGHTS: match the card labels and links rendered by script.js */
+
+.little-thought-card .tag {
+  display: inline-block;
+  font-family: "Space Mono", monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--purple);
+}
+
+.little-thought-card .read {
+  align-self: flex-end;
+  margin-top: 18px;
+  color: var(--purple);
+  font-family: "Space Mono", monospace;
+  font-size: 10px;
 }
