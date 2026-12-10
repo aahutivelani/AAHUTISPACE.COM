@@ -1,4 +1,5 @@
 
+
 const posts = [
   {
     id:1,
@@ -218,9 +219,7 @@ const posts = [
       <h3>SOURCES</h3>
 
       <p><strong>[1]</strong> Wikipedia — <em>Solitary confinement</em></p>
-
       <p><strong>[2]</strong> <em>The Resource Team: A Case Study of a Solitary Confinement Reform in Oregon</em> — PLOS ONE, 2023</p>
-
       <p><strong>[3]</strong> Stuart Grassian — research on the psychological effects of solitary confinement / SHU syndrome</p>
     `
   },
@@ -265,6 +264,65 @@ const posts = [
       <p>Ultimately, it is your choice. You can document your experiences, but you can also choose to be present in them.</p>
 
       <p><strong>The question is: Are you ready to sacrifice the moment for the memories of the moment?</strong></p>
+    `
+  },
+
+  {
+    id:5,
+    category:"thoughts",
+    read:"7 min read",
+    title:"Why I Choose to Be a Vegetarian",
+    excerpt:"A reflection on the environmental cost of eating meat, our food resources, and kindness towards other living beings.",
+    body:`
+      <p>I have always believed that kindness is something we should practise, not just preach. And that is one of the biggest reasons why I choose to be a vegetarian. But before getting into that, I want to talk about something that we often overlook: the environmental impact of eating meat.</p>
+
+      <p>The meat industry has a huge environmental impact, that future generations will also have to deal with. From pollution and food shortages to the depletion of our oceans, raising animals for food requires large amounts of water, energy, food and land.</p>
+
+      <h3>The environmental cost</h3>
+
+      <p>Let's start with pollution. Raising animals for food contributes significantly to water pollution. Waste from farms and slaughterhouses, along with bacteria, pesticides and antibiotics, can enter nearby streams and rivers and contaminate water sources. Animals raised for food also produce gases such as methane and ammonia, which contribute to environmental problems and affect the communities living around these farms. According to figures cited by the World watch Institute, animals raised for food account for between 15 and 20 per cent of worldwide methane emissions.</p>
+
+      <p>Then comes food shortage. Think about how much grain is required to raise animals for food. According to PETA India, it can take up to 10 kilograms of grain to produce just 1 kilogram of meat. Instead of that grain going directly towards feeding people, a large amount of it is used to feed animals. In a world where so many people still go hungry, shouldn't we question how efficiently we are using our food resources?</p>
+
+      <p>This is something I find particularly important. You want more varieties of food. You want this chicken, you want that meat, you want this octopus. But someone else could have used those resources to get a plate of rice just so they don't have to sleep hungry. Food is a basic right. You cannot ignore the fact that our choices have consequences for the resources available to others.</p>
+
+      <p>Our oceans are not being spared either. Commercial fishing has caused serious damage to marine ecosystems. A study reports that large fish populations have declined drastically over the past 50 years and that many major fisheries around the world are depleted or declining. Fishing nets also catch several other marine animals that are not even meant to be caught. They end up being discarded as by-catch. So, for every fish that reaches someone's plate, several other marine creatures might have lost their lives too.</p>
+
+      <p>Water is another major concern. While millions of people experience droughts and water shortages, an enormous amount of water is being used to raise animals for food. Water is needed to grow their feed, provide drinking water and clean farms and slaughterhouses. PETA India provides a comparison of the water required to produce different foods, showing how much more water meat production can require compared with crops such as wheat. When we already have limited water resources, shouldn't we be more careful about how we use them?</p>
+
+      <p>There is also the energy required to produce meat. From growing crops to feed animals to transporting them and freezing the final products, the entire process requires fuel and electricity. And then there is land. Forests are cleared to make space for farms and grazing animals. Overgrazing damages the soil, destroys plant life and contributes to desertification. In parts of India, grazing animals such as cows and goats consume vegetation that would otherwise help hold the soil together. When the vegetation disappears, fertile topsoil can be washed away, leaving the land increasingly barren.</p>
+
+      <p>These are all connected issues. Pollution, water shortages, food shortages, loss of biodiversity and destruction of land. We discuss environmental protection all the time, but how often do we think about the environmental cost of what we eat?</p>
+
+      <h3>But what about kindness?</h3>
+
+      <p>Environmental reasons aside, there is something that matters to me even more: kindness towards other living beings.</p>
+
+      <p>We all preach about kindness. We are told to be kind to one another, to understand other people and to consider their feelings. But how about we extend that kindness to organisms that are not able to speak like us, that cannot express their pain in a language we understand?</p>
+
+      <p>I have seen with my own eyes hens being held upside down on bikes and transported for kilometres just to be slaughtered. And then there is the treatment of female chickens in intensive egg production, where their bodies are pushed to produce far more eggs than they naturally would. They too have bodies. They too experience pain.</p>
+
+      <p>Can we imagine humans going through that much suffering?</p>
+
+      <p>Just because we don't see the slaughter directly when the meat reaches our plates does not mean that the animals were never slaughtered or that they never experienced pain. We only see what is presented to us. We don't see what happened before it reached us. But does that make the suffering any less real?</p>
+
+      <p>I often wonder how many people would actually be comfortable with the process if they had to face it themselves. If someone had to witness the entire process behind the food on their plate, would they look at it the same way? We might not see the pain, but we can imagine it, right? Can't we have a bit of humanity?</p>
+
+      <p>Humans consider themselves the most intelligent creatures. We have the ability to think, understand, question and make decisions. And yet, when it comes to other living beings, where does that understanding go? Where is our concern?</p>
+
+      <p>I also think we should consider the health aspect. Animals, just like humans, have bodies and can carry diseases. Their living conditions, the way they are raised and the use of antibiotics in animal agriculture all raise concerns about food safety. Contamination and foodborne infections are real healthcare concerns. We should not ignore the possibility of consuming contaminated animal products simply because we don't see what happens before they reach our plates.</p>
+
+      <p>We call ourselves environmentally conscious. We talk about plastic bans, pollution and all the other things we can do to protect the environment. And these things do matter. But how about we get concerned about such big issues too? Air pollution, water pollution, world hunger, the destruction of ecosystems and the suffering of animals. These are not isolated problems. Our food choices are connected to many of them.</p>
+
+      <p>I am not saying that everyone thinks about these things in the same way I do. But I do think we need to question our choices and understand their consequences. <strong>Having more food options should not come at the cost of ignoring the suffering of other living beings or the basic needs of people who are already struggling.</strong></p>
+
+      <p>Aren't we supposed to be humane?</p>
+
+      <p>That is what my point is.</p>
+
+      <p>And that is why I choose to be a vegetarian.</p>
+
+      <p><em>Credits for studies and claims apart from world watch – petaindia.com</em></p>
     `
   }
 ];
@@ -386,7 +444,6 @@ document.getElementById("themeBtn").onclick = () => {
 if(localStorage.getItem("aahuti-dark") === "true"){
   document.body.classList.add("dark");
 }
-
 
 // ==========================================
 // LITTLE THOUGHTS — separate from long blogs
