@@ -604,3 +604,4 @@ function openLittleThought(id){
 
 renderLittleThoughts();
 render();
+
